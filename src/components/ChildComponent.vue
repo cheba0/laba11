@@ -5,7 +5,7 @@
       type="text" 
       placeholder="Введите текст"
     />
-    <button @click="sendText">Отправить текст родителю</button>
+    <button @click="sendText">Отправить текст</button>
   </div>
 </template>
 

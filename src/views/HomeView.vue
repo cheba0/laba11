@@ -12,14 +12,11 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref } from 'vue'
 import ChildComponent from '../components/ChildComponent.vue'
 
 const receivedText = ref('')
-const dataFetch = ref([])
-const num = ref(3) // лимит записей
 
-// Обработчик emit
 const Text = (text) => {
   receivedText.value = text
 }
